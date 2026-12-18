@@ -1,0 +1,10 @@
+services:
+  agent-api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./examples:/app/examples
